@@ -1,7 +1,7 @@
 **MHString** is C# static class library with useful string utilities (and extensions).
 
 IMO - Here are some of the most useful from the library, but check out the others as well:
-* `StrSeg()` - Extract a string segment delimited by a character. This replaces many lines of code that uses IndexOf() followed by checking the returned variable. Performance-wise, this is as fast as String.Split() when there are 3 or fewer elements (.ini file and key-value parsing). String.Split() works similarly and has more functionality so use the appropriate tool.
+* `StrSeg()` - Extract a string segment delimited by a character. This replaces many lines of code that uses IndexOf() followed by checking the returned variable. Performance-wise, this is as fast as String.Split() when there are 3 or fewer elements (.ini file and key-value parsing). String.Split() works similarly and has more functionality so try to use the most appropriate tool for the job.
 * `StrSegLocate()` - Locates a string segment within a delimited string and returns the position where it's found.
 * `SubstringSafe()` - Useful to avoid exceptions that normally occur when using String.Substr() and a start position greater than the string length. Also, no exception when the number of characters to extract exceeds string length.
 * `HexToByte(), ByteToHex(), and HexToBase()` - Conversion utilities.
