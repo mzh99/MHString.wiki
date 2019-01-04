@@ -16,4 +16,4 @@ This library also includes a semi-intelligent CSV parser (`CSVSplit`) that handl
 Refer to the MHString.Tests project for samples of usage.
 
 Currently targets .Net Standard 2.0 and .Net Framework 4.6.1.
-To use the NuGet package, use [OCSS.StringUtil.MHString](https://www.nuget.org/packages/OCSS.StringUtil.MHString/)
+To use the NuGet package, refer to: [OCSS.StringUtil.MHString](https://www.nuget.org/packages/OCSS.StringUtil.MHString/)
