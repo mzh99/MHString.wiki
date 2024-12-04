@@ -13,7 +13,7 @@ All string functions include an extension so they can be used either way:
 
 This library also includes a semi-intelligent CSV parser (`CSVSplit`) that handles quoted fields properly.
 
-#2024 Updates: 
+**2024 Updates:**
 - Added intelligent word-wrapping for written text such as screenplays, etc.
 - Added other minor functionality such as CenterJustify() and InsertCharEvery().
 
