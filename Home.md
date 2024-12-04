@@ -15,7 +15,7 @@ This library also includes a semi-intelligent CSV parser (`CSVSplit`) that handl
 
 **2024 Updates:**
 - Added intelligent word-wrapping for written text such as screenplays, etc.
-- Added other minor functionality such as CenterJustify() and InsertCharEvery().
+- Added other minor functionality such as `CenterJustify()` and `InsertCharEvery()`.
 
 Refer to the MHString.Tests project for samples of usage.
 
